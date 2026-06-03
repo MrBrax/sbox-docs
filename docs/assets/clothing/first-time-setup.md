@@ -38,7 +38,7 @@ You will **never** need to add or adjust files within the core folders (e.g. the
 ## Grabbing Citizen Files 🤏
 
 
-![Locating citizen asset files](./images/docs/assets/clothing/images/grab-files.mp4)
+![Locating citizen asset files](./images/grab-files.mp4)
 
 Find useful files in `Steam\steamapps\common\sbox\addons\citizen\Assets\models\citizen`
 
@@ -54,13 +54,6 @@ Moving forward, we will use `citizen_REF.fbx` to build our clothing around it.
 :::
 
 
-
-:::tip
-By the end of this set up, you should have the citizen in your 3D software of choice and you'll be ready to make some clothing.
-
-:::
-
-
 ---
 
 
@@ -69,7 +62,7 @@ By the end of this set up, you should have the citizen in your 3D software of ch
 
 We also have the `citizen_human_male_REF` and `citizen_human_female_REF`  which both have the same use-case, but for the human versions of your clothing. 
 
-These can be found in `sbox\game\addons\citizen\Assets\models\citizen_human`. 
+These can be found in `sbox\addons\citizen\Assets\models\citizen_human`. 
 
 
 ![](./images/grabbing-human-files.png)
