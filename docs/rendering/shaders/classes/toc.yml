@@ -7,8 +7,12 @@ items:
   href: depth.md
 - name: Dynamic Reflections
   href: dynamic-reflections.md
+- name: Decals
+  href: decals.md
 - name: Fog
   href: fog.md
+- name: EnvMap
+  href: envmap.md
 - name: G-Buffer
   href: g-buffer.md
 - name: Light
