@@ -2,17 +2,19 @@
 title: "ISceneStartup"
 icon: "🚪"
 created: 2024-09-27
-updated: 2024-09-27
+updated: 2026-12-09
 ---
 
 # ISceneStartup
 
-This event interface allows you to listen to Scene startup events. These events are run in three places:
+This event interface allows you to listen to Scene startup events. These events run on every scene change, including:
 
 
 1. In editor, when pressing play
-2. In game, when loading a game
+2. In game, when loading a game or changing scene
 3. In game, when joining a server
+
+The host events only run on the host.
 
 
 ```csharp
@@ -75,20 +77,6 @@ public sealed class MyGameManager : GameObjectSystem<MyGameManager>, ISceneStart
 
 	void ISceneStartup.OnHostInitialize()
 	{
-		//
-		// We don't have a menu, but if we did we could put something in the menu
-		// scenes that we'd now be able to detect, and skip doing the stuff below.
-		//
-
-		//
-		// Spawn the engine scene.
-		// This scene is sent to clients when they join.
-		//
-		var slo = new SceneLoadOptions();
-		slo.IsAdditive = true;
-		slo.SetScene( "scenes/engine.scene" );
-		Scene.Load( slo );
-
 		// If we're not hosting a lobby, start hosting one
 		// so that people can join this game.
 		Networking.CreateLobby();
