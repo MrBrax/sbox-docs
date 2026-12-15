@@ -2,12 +2,12 @@
 title: "Rendering"
 icon: "🎨"
 created: 2026-04-10
-updated: 2026-04-10
+updated: 2026-12-15
 ---
 
 # Rendering
 
-Rendering, shaders, visual effects, and post-processing in s&box.
+s&box uses Borealis, a GPU-driven Vulkan renderer. You can build materials visually in Shader Graph or write Slang shaders for materials, graphics passes, post-processing and compute.
 
 ## [Effects](/rendering/effects/index.md)
 
@@ -23,4 +23,4 @@ Visual node-based shader editor for creating custom materials.
 
 ## [Shaders](/rendering/shaders/index.md)
 
-Writing shaders in code: HLSL shading models, render states, and GPU instancing.
+Start with a textured surface, expose controls in the Inspector and set shader parameters from C#.
